@@ -1,3 +1,5 @@
+<img width="275" height="183" alt="VirtualBox" src="https://github.com/user-attachments/assets/3613251d-91df-4fbc-bc18-6e325e97fbe9" />
+
 # 🖥️ Laboratório de Virtualização com VirtualBox
 
 Documentação técnica completa para criação e configuração de uma máquina virtual utilizando o Oracle VM VirtualBox. Este guia foi desenvolvido com foco em ambientes de estudo, testes e simulações, sendo ideal para profissionais e estudantes de TI.
